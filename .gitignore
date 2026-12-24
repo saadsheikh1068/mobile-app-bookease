@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+*.log
+.DS_Store
+.env*.local
+
+# Internal Guru upload copy (not part of the public repo)
+guru-portfolio.md

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BookEase — Sample Mobile App Preview by Saad Solutions</title>
+<meta name="description" content="Web preview of BookEase, a sample/concept Expo / React Native service-booking app prototype by Saad Solutions. Not published to any app store.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="page-head">
+  <div class="eyebrow">SAMPLE / CONCEPT PROJECT · SAAD SOLUTIONS</div>
+  <h1>Book<span>Ease</span></h1>
+  <p>A service-booking mobile app prototype built with Expo &amp; React Native — browse services,
+     pick a date and time, confirm, and manage your bookings. This page mirrors the app screens
+     in device frames so they can be viewed without an emulator.</p>
+  <span class="pill">PROTOTYPE · FICTIONAL DEMO DATA · NOT IN APP STORES</span>
+</header>
+
+<section class="section" id="shot-1">
+  <h2>Home &amp; Services</h2>
+  <p class="sub">A welcoming home screen with categories and popular services, plus a filterable service list. Try the category chips — they work.</p>
+  <div class="phones">
+    <figure><div class="phone"><div class="notch"></div><div class="screen">
+<div class="statusbar"><span>9:41</span><span>▂▄▆ ▰</span></div>
+<div class="appbar"><div class="logo">Book<span>Ease</span></div><span class="demo">DEMO</span></div>
+<div class="body"><div class="hero"><div class="eyebrow">BOOKEASE · SAMPLE APP</div>
+<h3>Home services,<br>booked in minutes.</h3>
+<p>Cleaning, repairs, beauty and wellness — pick a pro, choose a time, done.</p>
+<div class="search">⌕&nbsp; Search “deep cleaning”…</div></div>
+<div class="upcoming"><b>UPCOMING</b><span>You have 2 bookings coming up.</span></div>
+<div class="h">Browse by category</div>
+<div class="tiles">
+<div class="tile"><b>Home</b><span>2 services</span></div>
+<div class="tile"><b>Repairs</b><span>2 services</span></div>
+<div class="tile"><b>Beauty</b><span>2 services</span></div>
+<div class="tile"><b>Wellness</b><span>2 services</span></div></div>
+<div class="h">Most booked this week</div><article class="svc" data-cat="Beauty"><div class="ic" style="background:#C9A227">✂</div>
+<div class="mid"><div class="name">Haircut &amp; Styling</div><div class="prov">Studio Nine Salon (demo)</div><div class="meta">★ 5.0 (214) · 45 min</div></div>
+<div class="price"><b>$35</b><span>/ session</span><em>Book ›</em></div></article><article class="svc" data-cat="Wellness"><div class="ic" style="background:#8B5CF6">❀</div>
+<div class="mid"><div class="name">At-Home Massage</div><div class="prov">Calm Hands Therapy (demo)</div><div class="meta">★ 4.9 (167) · 60 min</div></div>
+<div class="price"><b>$55</b><span>/ session</span><em>Book ›</em></div></article><p class="note">Demo prototype — all services, prices and ratings are fictional sample data.</p></div><nav class="tabbar"><button class="tab on" data-tab="home"><span class="ic">⌂</span>Home</button><button class="tab" data-tab="services"><span class="ic">▦</span>Services</button><button class="tab" data-tab="bookings"><span class="ic">▤<span class="badge booking-badge">2</span></span>My Bookings</button><button class="tab" data-tab="profile"><span class="ic">◉</span>Profile</button></nav></div></div><figcaption>Home<small>Hero, categories, most-booked services</small></figcaption></figure>
+    <figure><div class="phone"><div class="notch"></div><div class="screen">
+<div class="statusbar"><span>9:41</span><span>▂▄▆ ▰</span></div>
+<div class="appbar"><div class="logo">Book<span>Ease</span></div><span class="demo">DEMO</span></div>
+<div class="body"><div class="title">Services</div>
+<p class="subtitle">Tap a service to pick a date and time.</p>
+<div class="chips" id="category-chips"><button class="chip on" data-filter="All">All</button><button class="chip" data-filter="Home">Home</button><button class="chip" data-filter="Repairs">Repairs</button><button class="chip" data-filter="Beauty">Beauty</button><button class="chip" data-filter="Wellness">Wellness</button></div>
+<div id="service-list"><article class="svc" data-cat="Home"><div class="ic" style="background:#0E9F8A">✦</div>
+<div class="mid"><div class="name">Deep Home Cleaning</div><div class="prov">Sparkle Crew (demo)</div><div class="meta">★ 4.9 (128) · 2–3 hrs</div></div>
+<div class="price"><b>$49</b><span>/ visit</span><em>Book ›</em></div></article><article class="svc" data-cat="Repairs"><div class="ic" style="background:#2563EB">🔧</div>
+<div class="mid"><div class="name">Plumber Visit &amp; Repair</div><div class="prov">FixFlow Plumbing (demo)</div><div class="meta">★ 4.8 (96) · 60–90 min</div></div>
+<div class="price"><b>$65</b><span>/ visit</span><em>Book ›</em></div></article><article class="svc" data-cat="Beauty"><div class="ic" style="background:#C9A227">✂</div>
+<div class="mid"><div class="name">Haircut &amp; Styling</div><div class="prov">Studio Nine Salon (demo)</div><div class="meta">★ 5.0 (214) · 45 min</div></div>
+<div class="price"><b>$35</b><span>/ session</span><em>Book ›</em></div></article><article class="svc" data-cat="Repairs"><div class="ic" style="background:#FF7A59">⚡</div>
+<div class="mid"><div class="name">Electrician Call-Out</div><div class="prov">VoltEdge (demo)</div><div class="meta">★ 4.7 (73) · 60 min</div></div>
+<div class="price"><b>$59</b><span>/ visit</span><em>Book ›</em></div></article><article class="svc" data-cat="Wellness"><div class="ic" style="background:#8B5CF6">❀</div>
+<div class="mid"><div class="name">At-Home Massage</div><div class="prov">Calm Hands Therapy (demo)</div><div class="meta">★ 4.9 (167) · 60 min</div></div>
+<div class="price"><b>$55</b><span>/ session</span><em>Book ›</em></div></article></div></div><nav class="tabbar"><button class="tab" data-tab="home"><span class="ic">⌂</span>Home</button><button class="tab on" data-tab="services"><span class="ic">▦</span>Services</button><button class="tab" data-tab="bookings"><span class="ic">▤<span class="badge booking-badge">2</span></span>My Bookings</button><button class="tab" data-tab="profile"><span class="ic">◉</span>Profile</button></nav></div></div><figcaption>Services<small>Category filter, prices, ratings</small></figcaption></figure>
+  </div>
+</section>
+
+<section class="section" id="shot-2">
+  <h2>Booking, My Bookings &amp; Profile</h2>
+  <p class="sub">Pick a day and time slot, confirm, and the booking lands in My Bookings — exactly as the React Native state flow does. Try confirming and cancelling.</p>
+  <div class="phones">
+    <figure><div class="phone"><div class="notch"></div><div class="screen">
+<div class="statusbar"><span>9:41</span><span>▂▄▆ ▰</span></div>
+<div class="appbar"><div class="logo">Book<span>Ease</span></div><span class="demo">DEMO</span></div>
+<div class="body"><div class="back">‹ Back</div>
+<div class="bhead"><div class="ic" style="background:#0E9F8A">✦</div><div>
+<h3>Deep Home Cleaning</h3><div class="prov">Sparkle Crew (demo)</div>
+<div class="meta">★ 4.9 (128 demo reviews) · 2–3 hrs</div></div></div>
+<p class="blurb">Kitchen, bathrooms and living areas, deep-cleaned by a two-person team.</p>
+<div class="h">Choose a day</div><div class="days" id="day-picker"><button class="day" data-day="Fri, Dec 26"><small>Fri</small><b>26</b></button><button class="day on" data-day="Sat, Dec 27"><small>Sat</small><b>27</b></button><button class="day" data-day="Sun, Dec 28"><small>Sun</small><b>28</b></button><button class="day" data-day="Mon, Dec 29"><small>Mon</small><b>29</b></button><button class="day" data-day="Tue, Dec 30"><small>Tue</small><b>30</b></button></div>
+<div class="h">Choose a time</div><div class="slots" id="slot-picker"><button class="slot" data-slot="09:00 AM">09:00 AM</button><button class="slot on" data-slot="10:30 AM">10:30 AM</button><button class="slot" data-slot="12:00 PM">12:00 PM</button><button class="slot" data-slot="02:00 PM">02:00 PM</button><button class="slot" data-slot="03:30 PM">03:30 PM</button><button class="slot" data-slot="05:00 PM">05:00 PM</button></div>
+<div class="summary"><span id="summary-when">Sat, Dec 27 · 10:30 AM</span><span><b>$49</b> <small>/ visit</small></span></div>
+<button class="cta" id="confirm-booking">Confirm booking</button>
+<p class="note">Prototype only — no real booking, payment or provider is involved.</p></div><div class="toast" id="booking-toast"></div><nav class="tabbar"><button class="tab" data-tab="home"><span class="ic">⌂</span>Home</button><button class="tab on" data-tab="services"><span class="ic">▦</span>Services</button><button class="tab" data-tab="bookings"><span class="ic">▤<span class="badge booking-badge">2</span></span>My Bookings</button><button class="tab" data-tab="profile"><span class="ic">◉</span>Profile</button></nav></div></div><figcaption>Booking<small>Date &amp; time-slot picker, summary, confirm</small></figcaption></figure>
+    <figure><div class="phone"><div class="notch"></div><div class="screen">
+<div class="statusbar"><span>9:41</span><span>▂▄▆ ▰</span></div>
+<div class="appbar"><div class="logo">Book<span>Ease</span></div><span class="demo">DEMO</span></div>
+<div class="body"><div class="title">My Bookings</div>
+<p class="subtitle" id="bookings-subtitle">2 upcoming bookings</p>
+<div id="bookings-list"><article class="booking"><div class="top"><span class="name">Deep Home Cleaning</span>
+<span class="status">Confirmed</span></div><div class="prov">Sparkle Crew (demo)</div>
+<div class="when">Sat, Dec 27 · 10:30 AM</div><div class="bottom"><b>$49</b>
+<button class="cancel">Cancel booking</button></div></article><article class="booking"><div class="top"><span class="name">Haircut &amp; Styling</span>
+<span class="status">Confirmed</span></div><div class="prov">Studio Nine Salon (demo)</div>
+<div class="when">Mon, Dec 29 · 02:00 PM</div><div class="bottom"><b>$35</b>
+<button class="cancel">Cancel booking</button></div></article></div><p class="note">Confirm a booking on the previous screen and it appears here instantly — in this preview and in the React Native app. Cancelling removes it.</p></div><nav class="tabbar"><button class="tab" data-tab="home"><span class="ic">⌂</span>Home</button><button class="tab" data-tab="services"><span class="ic">▦</span>Services</button><button class="tab on" data-tab="bookings"><span class="ic">▤<span class="badge booking-badge">2</span></span>My Bookings</button><button class="tab" data-tab="profile"><span class="ic">◉</span>Profile</button></nav></div></div><figcaption>My Bookings<small>Upcoming bookings with cancel action</small></figcaption></figure>
+    <figure><div class="phone"><div class="notch"></div><div class="screen">
+<div class="statusbar"><span>9:41</span><span>▂▄▆ ▰</span></div>
+<div class="appbar"><div class="logo">Book<span>Ease</span></div><span class="demo">DEMO</span></div>
+<div class="body"><div class="title">Profile</div>
+<div class="profile-card"><div class="avatar">A</div><div>
+<div class="name">Alex Demo</div><div class="email">alex.demo@example.com</div>
+<div class="member">Sample account · 2 upcoming</div></div></div>
+<div class="menu"><div class="row"><div class="ic">▤</div><div class="mid"><div class="lab">My bookings</div><div class="hint">Upcoming &amp; past</div></div><span class="chev">›</span></div><div class="row"><div class="ic">♥</div><div class="mid"><div class="lab">Saved pros</div><div class="hint">Demo list</div></div><span class="chev">›</span></div><div class="row"><div class="ic">⌖</div><div class="mid"><div class="lab">Saved addresses</div><div class="hint">Home · Office</div></div><span class="chev">›</span></div><div class="row"><div class="ic">▭</div><div class="mid"><div class="lab">Payment methods</div><div class="hint">Not connected in prototype</div></div><span class="chev">›</span></div><div class="row"><div class="ic">⚙</div><div class="mid"><div class="lab">Settings</div><div class="hint">Notifications, language</div></div><span class="chev">›</span></div><div class="row"><div class="ic">?</div><div class="mid"><div class="lab">Help &amp; support</div><div class="hint">FAQs and contact</div></div><span class="chev">›</span></div></div>
+<p class="note">BookEase is a sample/concept prototype by Saad Solutions. It is not published to the App Store or Google Play, and this profile is fictional demo data.</p></div><nav class="tabbar"><button class="tab" data-tab="home"><span class="ic">⌂</span>Home</button><button class="tab" data-tab="services"><span class="ic">▦</span>Services</button><button class="tab" data-tab="bookings"><span class="ic">▤<span class="badge booking-badge">2</span></span>My Bookings</button><button class="tab on" data-tab="profile"><span class="ic">◉</span>Profile</button></nav></div></div><figcaption>Profile<small>Sample account and settings menu</small></figcaption></figure>
+  </div>
+</section>
+
+<footer>
+  BookEase is a sample/concept prototype by <strong>Saad Solutions</strong>, created to showcase the Guru service
+  “Android &amp; iOS Mobile App Development”. It is <strong>not published</strong> to the App Store or Google Play,
+  and every service, price, rating and booking shown is fictional demo data.<br>
+  Run the real app with Expo — see the README in the project root.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
